@@ -1,0 +1,106 @@
+PRIVACY POLICY — Starry Hunter (星空猎手)
+
+Effective date: December 4, 2026
+Last updated: December 4, 2026
+Developer: freedom57
+Application: Starry Hunter (Android package name: com.voidhunter.spacehunter)
+Contact email: moing97@Gmail.com
+
+This Privacy Policy explains how freedom57 ("we", "us", "our") collects, uses, stores, shares and protects information when you use the mobile game Starry Hunter (the "Game"), and describes the rights available to you. Please read this Policy carefully before using the Game.
+
+1. INFORMATION WE COLLECT
+
+1.1 Information you provide
+The Game does not require registration or login. We do not ask for your name, phone number, email address, national ID or any other directly identifying information, and the Game does not offer in-app purchases. Game progress, settings and in-game currency are stored only in the app's private storage on your device.
+
+1.2 Device and identifier information
+To deliver advertising, measure ad performance, prevent fraud and analyze crashes, we and the third-party SDKs listed below may collect:
+(a) the Android Advertising ID and App Set ID;
+(b) device information such as device model, manufacturer, operating system version, screen size and language, and system locale;
+(c) app information such as app version and install source (through Google Play install-referrer attribution);
+(d) network information such as your IP address, which is used to establish network connections and may be used by Google to infer an approximate region. We do not collect your precise location.
+
+1.3 Anonymous gameplay analytics
+Unless you turn off "Anonymous Analytics" in Settings, we record anonymous gameplay events such as app open and close, session duration, stage start and completion, boss appearance and defeat, level-ups and skill selections, ad impressions and reward results, and in-game shop events. These events are used only to analyze game balance and stability and do not contain your name, contact details or other directly identifying information.
+
+1.4 Crash and diagnostic information
+To diagnose crashes and performance problems, our crash-reporting SDK collects crash stack traces, device state at the time of the crash, operating system version, app version and Firebase Installation ID.
+
+1.5 Advertising information
+The Game shows rewarded video ads and interstitial ads. The advertising SDK may collect the advertising identifier, IP address, device information, and ad impression and click records for ad delivery, frequency capping, attribution and fraud prevention. Where required by applicable law (for example, the European Economic Area and the United Kingdom), we first present a consent form through Google's official consent management platform so that you can choose whether to consent to personalized advertising. You can also disable personalized ads or reset your advertising ID at any time in your device settings.
+
+1.6 Information we do NOT collect
+The Game does not collect your precise location, contacts, SMS or call logs, photos or videos, microphone recordings, camera images, calendar, health data or biometric information, and does not read the list of other apps or files on your device.
+
+2. PERMISSIONS USED
+
+The Android version of the Game declares and uses the following permissions:
+(a) INTERNET — to load ads and report anonymous analytics and crash data. Core gameplay remains playable offline.
+(b) ACCESS_NETWORK_STATE — to check whether a network connection is available and avoid repeated ad or reporting retries while offline.
+(c) WAKE_LOCK — to keep the process running during short tasks such as ad playback and data reporting.
+(d) com.google.android.gms.permission.AD_ID — to access the Advertising ID for ad delivery, frequency capping, attribution and fraud prevention.
+(e) ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS (Android 13+) — for advertising identifiers, attribution and topic-based ads under the Android Privacy Sandbox.
+(f) com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE — to determine the install source through Google Play for ad performance measurement.
+(g) FOREGROUND_SERVICE — so that Firebase/AndroidX can complete background data-reporting tasks.
+(h) An app-internal signature permission (DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION) — used only for communication between components inside this app and not related to your personal data.
+
+None of these permissions is used to read your private content. You can review permission status in your device settings. Disabling network access affects ads and data reporting but does not affect offline gameplay.
+
+3. HOW WE USE INFORMATION
+
+We use the information described above to:
+(a) provide and maintain the Game's core features and save data;
+(b) analyze level difficulty, skill balance and player retention in order to improve the Game;
+(c) display rewarded video and interstitial ads that keep the Game free to play;
+(d) measure advertising performance, perform attribution and prevent fraud;
+(e) diagnose crashes, fix defects and maintain service security and stability;
+(f) comply with applicable legal obligations.
+
+We do not use your personal information for automated decision-making that produces legal effects, and we do not sell your personal information.
+
+4. THIRD-PARTY SDKS AND DATA SHARING
+
+The Game integrates the following third-party services. Their data processing is governed by their own privacy policies:
+(a) Google AdMob (advertising): https://support.google.com/admob/answer/6128543
+(b) Google User Messaging Platform (consent management): https://developers.google.com/admob/android/privacy
+(c) Firebase Analytics (anonymous analytics): https://firebase.google.com/support/privacy
+(d) Firebase Crashlytics (crash reporting): https://firebase.google.com/support/privacy
+(e) Google Privacy Policy: https://policies.google.com/privacy
+
+These services are provided by Google LLC. Data may be transferred to and processed on servers outside your country or region, including in the United States. Except as described above or as required by law, we do not sell, rent or share your personal information with any third party.
+
+5. STORAGE AND RETENTION
+
+(a) Game saves, settings and local analytics logs are stored in the app's private directory on your device and are deleted when you uninstall the Game.
+(b) Anonymous analytics and crash data are retained by Firebase in accordance with its retention policies (generally 14 to 26 months) and are then deleted or anonymized.
+(c) Advertising-related data is retained by Google in accordance with its privacy policy.
+(d) We retain information only for as long as necessary to fulfill the purposes described in this Policy, unless a longer retention period is required by law.
+
+6. YOUR RIGHTS AND CHOICES
+
+(a) Turn off anonymous analytics: open "Settings" in the Game and switch off "Anonymous Analytics" to stop anonymous event reporting (the local analytics file remains on your device and is deleted when you uninstall the Game).
+(b) Manage advertising: in Android "Settings → Google → Ads", you can delete your advertising ID, disable personalized ads or reset your advertising ID. In the EEA, the UK and similar regions, you can also review or change your consent at any time (the consent form can be reopened from system settings).
+(c) Delete local data: uninstalling the Game removes all save data and local logs from your device.
+(d) Access, correction, deletion and withdrawal of consent: because the Game does not create accounts or collect directly identifying information, we are generally unable to identify a specific individual. If you still have a request, contact us using the details at the end of this Policy and we will respond within the period required by applicable law.
+
+7. CHILDREN'S PRIVACY
+
+The Game is not directed to children under 13 (or such lower age as may apply in your jurisdiction) and we do not knowingly collect personal information from children. If you are a parent or guardian and believe we have collected information from a child without consent, please contact us and we will delete it promptly. We do not tag users as under the age of consent in the ad consent form. If you distribute the Game to children, you must mark the app as "child-directed" in AdMob and adjust this Policy and your ad configuration accordingly.
+
+8. DATA SECURITY
+
+We take reasonable technical and organizational measures to protect information, including transmitting data over HTTPS, using the platform's app-private storage, and restricting internal access. However, no method of transmission or storage is completely secure. If a security incident occurs, we will notify you as required by applicable law.
+
+9. CHANGES TO THIS POLICY
+
+We may update this Policy due to changes in features, SDK updates or legal requirements. When we do, we will publish the new version in the Game or on this page and update the "Last updated" date. We will highlight material changes. Your continued use of the Game after an update means you accept the updated Policy.
+
+10. CONTACT US
+
+If you have any questions, comments or complaints about this Policy or our processing of personal information, please contact us:
+Developer: freedom57
+Email: moing97@Gmail.com
+
+We will respond within 15 business days of receiving your request.
+
+This Policy is governed by the laws of the developer's jurisdiction, without prejudice to any mandatory consumer-protection rights you may have under local law. Matters not covered by this Policy are governed by applicable laws and regulations.
