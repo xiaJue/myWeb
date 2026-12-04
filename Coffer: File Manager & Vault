@@ -1,0 +1,188 @@
+PRIVACY POLICY
+Coffer: File Manager & Vault
+
+Effective date: December 4, 2026
+Last updated: December 4, 2026
+
+1. WHO WE ARE
+This Privacy Policy explains how the mobile application "Coffer: File Manager &
+Vault" (package name: com.coffer.filemanager) ("the App") handles information.
+The App is developed and published on Google Play by the developer Freedom57
+("we", "us", "our").
+
+Developer / legal entity: Freedom57
+Application: Coffer: File Manager & Vault
+Package name: com.coffer.filemanager
+Contact email: moing97@gmail.com
+
+By installing or using the App you agree to this Privacy Policy. If you do not
+agree, please do not use the App.
+
+2. SUMMARY
+- We do not operate a server that stores your files. Your files are processed
+  locally on your device and are never uploaded to us.
+- No account or registration is required.
+- The App shows ads through Google AdMob and uses Google Firebase for analytics
+  and crash reporting. These third-party services may collect limited technical
+  data as described in Section 4.
+- You can turn analytics off at any time in Settings > Privacy inside the App.
+
+3. YOUR FILES AND VAULT CONTENT
+3.1 Local processing. Browsing, searching, sorting, cleaning, compressing,
+extracting, previewing, renaming, deleting and moving files are performed on your
+device. We do not receive, collect, store, transmit or share your files, file
+names, folder structures, file contents or thumbnails.
+
+3.2 Vault. Files you move into the Vault are encrypted on your device using
+AES-256 encryption before being written to storage. Your Vault password and your
+24-word recovery code are never transmitted to us or to any third party, and we
+cannot reset, recover or access them. If you lose your password and recovery
+code, the encrypted files cannot be recovered by anyone, including us.
+
+3.3 Permissions for files. The App requests access to photos, videos, audio and
+files only to display and manage files that you choose to browse or edit. You may
+revoke these permissions at any time in your device settings; some features will
+then stop working.
+
+4. INFORMATION COLLECTED AUTOMATICALLY BY THIRD-PARTY SERVICES
+The App integrates the following Google services. They may collect data
+independently under their own privacy policies.
+
+4.1 Advertising - Google AdMob
+Purpose: to display and measure advertisements.
+Data that may be collected: advertising ID (Android Advertising ID), IP address,
+approximate location derived from IP address, device model, operating system
+version, language, app version, network type, and ad interaction data such as
+impressions and clicks.
+Google privacy policy: https://policies.google.com/privacy
+Google ads and data: https://policies.google.com/technologies/ads
+You can reset or delete your advertising ID and opt out of personalized
+advertising in your device settings (Settings > Google > Ads, or equivalent).
+Where required by applicable law, personalized advertising is subject to your
+consent.
+
+4.2 Analytics and crash reporting - Google Firebase Analytics and Crashlytics
+Purpose: to understand feature usage and to diagnose crashes and improve
+stability.
+Data that may be collected: app usage events (for example, screens opened and
+features used), device model, operating system version, app version, language,
+crash stack traces, performance data, and a randomly generated app instance
+identifier.
+We do not send file names, file contents, folder paths, vault contents,
+passwords or recovery codes to these services.
+You can disable analytics in the App at any time: Settings > Privacy > Analytics.
+Firebase privacy information: https://firebase.google.com/support/privacy
+
+4.3 Purchases - Google Play Billing
+Purpose: to process in-app purchases and subscriptions of the premium version.
+Data that may be processed: purchase status, product identifier, order
+identifier and country of purchase. Payment card details are handled exclusively
+by Google Play; we never receive or store your payment information.
+Google Play privacy policy: https://policies.google.com/privacy
+
+4.4 Network data. The App requires internet access to load ads, analytics
+services and to verify purchases. We do not use the network to upload your
+personal files.
+
+5. PERMISSIONS AND WHY THEY ARE USED
+- Photos, videos and audio (READ_MEDIA_IMAGES, READ_MEDIA_VIDEO,
+  READ_MEDIA_AUDIO and, on older Android versions, READ_EXTERNAL_STORAGE):
+  to display media files and file information.
+- All files access (MANAGE_EXTERNAL_STORAGE): to browse folders, manage files and
+  store the encrypted Vault in a public directory so it survives app
+  reinstallation. This permission is used only for file management features that
+  you initiate.
+- Install packages (REQUEST_INSTALL_PACKAGES): to let you install an APK file that
+  you explicitly open from the file browser. Installation always requires your
+  confirmation in the system dialog.
+- Notifications (POST_NOTIFICATIONS): to show progress while files are being
+  encrypted into the Vault and to notify you when the operation finishes.
+- Biometrics (USE_BIOMETRIC): to unlock the Vault with your fingerprint or face
+  where you enable this option. Biometric data is processed by your device and is
+  never accessible to the App or transmitted anywhere.
+- Modify system settings (WRITE_SETTINGS): to adjust screen brightness while you
+  use the built-in image or video viewer, and to restore it afterwards.
+- Network access (INTERNET, ACCESS_NETWORK_STATE): to load ads, analytics and
+  purchase services.
+
+6. HOW INFORMATION IS USED
+We use the limited data described above to:
+- provide and maintain the App's file management and Vault features;
+- display and measure advertising;
+- understand usage trends and improve features;
+- diagnose crashes and fix bugs;
+- process and restore purchases;
+- comply with legal obligations and enforce our terms.
+
+We do not use your files or Vault content for advertising, profiling or any other
+purpose. We do not sell your personal data.
+
+7. SHARING AND THIRD PARTIES
+We do not sell, rent or trade personal data. Data may be shared only with:
+- Google AdMob (advertising);
+- Google Firebase Analytics and Crashlytics (analytics and crash reporting);
+- Google Play (billing and app distribution);
+- competent authorities, if required by applicable law or to protect rights and
+  safety.
+These providers process data under their own privacy policies linked in
+Section 4. Some of them may process data outside your country, including in the
+United States, using appropriate safeguards required by applicable law.
+
+8. DATA RETENTION AND DELETION
+8.1 Data on your device. Files, Vault content, settings and app data remain on
+your device until you delete them. Uninstalling the App or clearing its data
+removes local app data from your device. Vault files stored in a public directory
+are also removed when you uninstall the App or delete them in the App; if you
+keep a backup outside the App, you are responsible for it.
+8.2 Analytics and crash data. Aggregated analytics and crash reports are retained
+by Google Firebase according to our configuration and Google's retention rules.
+To request deletion of analytics or crash data associated with your app
+instance, contact us at moing97@gmail.com. We will respond within the period
+required by applicable law.
+8.3 Advertising data. Advertising data is retained by Google according to its own
+policies. You can reset or delete your advertising ID in your device settings.
+
+9. SECURITY
+We take reasonable technical and organizational measures to protect information.
+Vault files are encrypted on your device with AES-256, and encryption keys are
+derived from your password and never stored on our servers. No method of
+transmission or storage is completely secure, and we cannot guarantee absolute
+security. You are responsible for keeping your password and recovery code safe
+and for maintaining device-level protection such as a screen lock.
+
+10. YOUR RIGHTS
+Depending on your country or state of residence, you may have the right to:
+- access, correct or delete personal data;
+- object to or restrict certain processing;
+- withdraw consent to personalized advertising or analytics;
+- lodge a complaint with your local data protection authority.
+To exercise these rights, contact us at moing97@gmail.com. Because the App does
+not have user accounts and does not store your files on a server, we may be unable
+to identify data relating to you without additional information.
+
+11. CHILDREN'S PRIVACY
+The App is not directed to children under the age of 13 (or the equivalent
+minimum age in your jurisdiction). We do not knowingly collect personal data from
+children. If you believe a child has provided personal data to us, contact us and
+we will delete it.
+
+12. INTERNATIONAL USERS
+The App is available in multiple countries. Third-party providers listed in
+Section 7 may process data in countries other than yours. Where required, we rely
+on appropriate safeguards for such transfers.
+
+13. CHANGES TO THIS POLICY
+We may update this Privacy Policy from time to time. The updated version will be
+posted at this URL with a new "Last updated" date. Material changes will be
+reflected in the App or on the store listing where required. Continued use of the
+App after an update means you accept the updated policy.
+
+14. CONTACT
+If you have questions about this Privacy Policy or our data practices, contact:
+
+Developer: Freedom57
+App: Coffer: File Manager & Vault
+Email: moing97@gmail.com
+
+This Privacy Policy applies to the Google Play listing of "Coffer: File Manager &
+Vault" (com.coffer.filemanager).
