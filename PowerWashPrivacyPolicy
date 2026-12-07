@@ -1,1 +1,160 @@
-
+Privacy Policy — Power Wash: Cleaning Games
+App name: Power Wash: Cleaning Games
+Package name: com.paperwash.powerwash
+Platform: Android (Google Play)
+Developer: freedom57 (Google Play developer account) ("we", "us", "our")
+Contact email: moing97@gmail.com
+Effective date: December 7, 2026
+Last updated: December 7, 2026
+Publishing note: this policy must be reachable at a public URL and linked from the
+Play Store listing and from inside the app. The contact address above is a real, monitored
+inbox — Play reviewers and AdMob both check it, and it is how users exercise their data rights.
+1. Summary
+Power Wash: Cleaning Games is a single-player cleaning game. We do not ask you to create an
+account, and we do not operate any server that stores your personal data. Your game progress
+is saved only on your own device.
+The only third party that receives data is Google, through the Google Mobile Ads SDK
+(AdMob), which is how the app shows advertising. That SDK collects device identifiers and
+ad-interaction data so that ads can be delivered, capped, measured and protected against fraud.
+We do not collect your name, email address, phone number, contacts, photos, precise location,
+microphone audio, or any health, biometric or financial information.
+2. Information collected
+2.1 Information that stays on your device
+The app stores the following locally, in its private app storage. It never leaves your device
+and is not transmitted to us or to anyone else:
+Data
+Purpose
+Game progress (levels cleared, stars, coins, unlocked tools)
+So you can continue where you left off
+In-game settings (sound, language, rotation preference)
+To remember your preferences
+Local flags (tutorial seen, daily reward claimed time, hint quota)
+To run in-game features correctly
+You can delete all of it at any time by clearing the app's storage in Android Settings, or by
+uninstalling the app.
+2.2 Information collected by our advertising partner
+The app displays ads through Google AdMob (Google Mobile Ads SDK, com.google.android.gms:play-services-ads).
+When ads are requested, the SDK may collect and process:
+Data
+Examples
+Why
+Device or other identifiers
+Advertising ID (AAID), App Set ID, IP address
+Ad delivery, frequency capping, fraud prevention
+Approximate location
+Country / region inferred from your IP address (not GPS)
+Serving ads appropriate to your region, legal compliance
+Device information
+Device model, manufacturer, operating-system version, screen size, language, network type
+Ad rendering and compatibility
+App information
+App version, package name
+Ad request formatting, diagnostics
+Ad interaction data
+Ads shown, clicks, time in ad, conversion events
+Measuring ad performance, billing, reporting
+Diagnostic and performance data
+SDK errors, load failures, latency
+Troubleshooting and fraud detection
+We do not receive this data in identifiable form. We only see aggregated AdMob reports
+(impressions, clicks, estimated revenue, country-level breakdowns) through the AdMob console.
+2.3 What we do not collect
+- No account, name, email address or phone number
+- No precise (GPS) location
+- No contacts, calendar, SMS, call logs
+- No photos, videos, files or camera access
+- No microphone or voice recordings
+- No health, biometric or financial information
+- No analytics, crash-reporting or attribution SDK of any kind
+- No advertising or tracking performed by us outside of Google AdMob
+3. How the information is used
+Data processed through the Google Mobile Ads SDK is used to:
+1. Request, deliver and render ads (rewarded video, interstitial and native ads);
+2. Limit how often you see the same ad;
+3. Measure ad performance and calculate advertising revenue;
+4. Detect and prevent invalid traffic, click fraud and policy abuse;
+5. Comply with legal obligations and enforce advertising policies.
+We do not use your data for profiling you as an individual, and we do not combine it with any
+other data source to identify you.
+4. Sharing with third parties
+We do not sell your personal information, and we do not share it with anyone except the
+advertising provider described below.
+Google LLC / Google Ireland Limited — Google AdMob
+Google acts as an independent data controller for the data its advertising SDK collects.
+Google's handling of that data is governed by its own policies:
+- Google Privacy Policy: https://policies.google.com/privacy
+- How Google uses information from sites or apps that use its services: https://policies.google.com/technologies/partner-sites
+- Google Advertising Technologies: https://policies.google.com/technologies/ads
+Other than Google, no third party receives data from this app. There is no other SDK, no
+analytics provider, no crash reporter, no attribution service and no social-network integration.
+We may also disclose information if required by applicable law, regulation, legal process or
+enforceable governmental request, or to protect our rights and the safety of users.
+5. Personalized advertising and your choices
+Ads may be personalized based on your Advertising ID, or non-personalized. You can control this:
+In the app. Where required by law (for example in the EEA, the UK and Switzerland), the app
+shows a Google-certified consent message before any personalized advertising is served. You can
+change your choice at any time from the privacy options entry in the app's Settings screen.
+On your device (Android).
+- Settings → Google → Ads → Delete advertising ID — removes the Advertising ID, so apps can
+only serve non-personalized ads.
+- Settings → Google → Ads → Ads personalization — turns personalized advertising on or off.
+In your Google account. https://adssettings.google.com
+If you decline personalized advertising, you will still see ads — they will simply be
+non-personalized (based on context such as your approximate region and the app you are using).
+6. Legal bases for processing (EEA, UK and Switzerland)
+Where the GDPR or UK GDPR applies, we rely on the following legal bases:
+Processing
+Legal basis
+Serving personalized ads and measuring their performance
+Your consent, collected through the Google-certified consent message, which you may withdraw at any time
+Serving non-personalized ads, fraud prevention, security, diagnostics
+Our legitimate interests in funding the app, keeping it secure and preventing abuse
+Complying with legal obligations
+Legal obligation
+Withdrawing consent does not affect the lawfulness of processing carried out before withdrawal.
+7. Your privacy rights
+Depending on where you live, you may have some or all of the following rights:
+- Access — to know what personal data is processed about you;
+- Rectification — to correct inaccurate data;
+- Erasure — to have your data deleted;
+- Restriction and objection — to limit or object to certain processing;
+- Portability — to receive your data in a portable format;
+- Withdraw consent — at any time, without affecting prior processing;
+- Non-discrimination — you will not be penalized for exercising your rights.
+California residents (CCPA/CPRA): we do not sell personal information and we do not share it
+for cross-context behavioral advertising on our own behalf. Personalized advertising delivered by
+Google may be considered "sharing" under the CPRA; you can opt out through the in-app privacy
+options or through your Android advertising settings as described in Section 5. We do not
+knowingly collect or sell the personal information of consumers under 16.
+How to exercise your rights. Because the app has no account and we hold no identifying
+records, most requests can be fulfilled directly through the controls in Section 5, or by
+clearing the app's data / uninstalling the app. For anything else, email
+moing97@gmail.com with the subject line "Privacy request". We will respond within the
+timeframe required by applicable law (normally 30 days, or 45 days for California requests).
+Requests relating to data held by Google should be directed to Google using the links in
+Section 4.
+8. Data retention
+- Local game data is kept on your device until you clear the app's storage or uninstall the
+app. It is not backed up to us.
+- Advertising data collected by the Google Mobile Ads SDK is retained by Google according to
+Google's own retention policies; see Section 4. We do not hold a copy.
+9. Security
+The app transmits advertising requests over encrypted connections (HTTPS/TLS) using Google's SDK.
+Local game data is stored in the app's private sandbox, which other apps on a standard,
+non-rooted device cannot read. No method of electronic storage or transmission is completely
+secure, but we keep the amount of data involved as small as possible: there is no account, no
+server of ours, and no personal profile to breach.
+10. Children's privacy
+The app is not directed to children. It is intended for a general audience aged 13 and over
+(16 and over in the EEA and the UK where local law requires).
+We do not knowingly collect personal information from children. Advertising in the app is not
+configured as child-directed, and we do not request any data that would identify a child. If you
+are a parent or guardian and believe a child has provided personal information to us, contact
+moing97@gmail.com and we will take steps to delete it.
+11. International data transfers
+Advertising data may be processed by Google on servers located outside your country, including in
+the United States. Where personal data protected by the GDPR or UK GDPR is transferred outside the
+EEA or the UK, Google relies on appropriate safeguards such as the EU Standard Contractual Clauses
+and, where applicable, the EU–US Data Privacy Framework. See Google's Privacy Policy for details.
+12. Third-party links
+The app may show advertisements that link to third-party websites or app stores. We do not control
