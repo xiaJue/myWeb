@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Arrowbend</title>
+<meta name="description" content="Privacy Policy for Arrowbend, an offline arrow puzzle game developed by freedom57.">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1a1d24; --muted:#5d6472; --line:#e4e7ee;
+    --card:#f7f8fb; --accent:#1a6ee0; --accent-soft:#eaf1fd;
+    --warn-bg:#fff8e6; --warn-line:#f0d9a0;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0f1218; --fg:#e6e9f0; --muted:#9aa3b2; --line:#262c38;
+      --card:#161b24; --accent:#6aa8ff; --accent-soft:#17253c;
+      --warn-bg:#20200f; --warn-line:#4a4420;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px; line-height:1.68; letter-spacing:.005em;
+  }
+  .wrap{max-width:780px; margin:0 auto; padding:56px 24px 80px}
+  header{border-bottom:1px solid var(--line); padding-bottom:26px; margin-bottom:38px}
+  .brand{display:flex; align-items:center; gap:12px; margin-bottom:18px}
+  .logo{
+    width:38px; height:38px; border-radius:10px; flex:none;
+    background:linear-gradient(135deg,#ff5c6c,#ff9a3c 45%,#33e0a6);
+    display:grid; place-items:center; color:#0f1218; font-weight:800; font-size:19px;
+  }
+  .brand b{font-size:15px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); font-weight:600}
+  h1{font-size:34px; line-height:1.2; margin:0 0 10px; letter-spacing:-.02em}
+  .meta{color:var(--muted); font-size:14px}
+  .meta span{white-space:nowrap}
+  h2{
+    font-size:20px; margin:44px 0 14px; letter-spacing:-.01em;
+    padding-left:14px; border-left:3px solid var(--accent);
+  }
+  h3{font-size:16px; margin:26px 0 8px}
+  p{margin:0 0 14px}
+  ul,ol{margin:0 0 16px; padding-left:22px}
+  li{margin-bottom:7px}
+  a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+  a:hover{border-bottom-color:var(--accent)}
+  code{background:var(--card); padding:1px 6px; border-radius:4px; font-size:14px}
+  .lead{font-size:17px; color:var(--muted); margin-bottom:30px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px 24px; margin:0 0 26px}
+  .card h3{margin-top:0}
+  .note{background:var(--warn-bg); border:1px solid var(--warn-line); border-radius:10px; padding:16px 20px; margin:0 0 22px; font-size:15px}
+  .note strong{display:block; margin-bottom:4px}
+  table{width:100%; border-collapse:collapse; margin:0 0 22px; font-size:15px}
+  th,td{text-align:left; padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-weight:600; color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.06em}
+  tr:last-child td{border-bottom:none}
+  .yes{color:#1a8f4c; font-weight:600}
+  .no{color:var(--muted)}
+  .toc{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 8px; padding:0; list-style:none}
+  .toc li{margin:0}
+  .toc a{display:inline-block; font-size:13.5px; padding:6px 11px; border-radius:20px; background:var(--accent-soft); color:var(--accent)}
+  .toc a:hover{border-bottom-color:transparent}
+  footer{margin-top:56px; padding-top:24px; border-top:1px solid var(--line); color:var(--muted); font-size:14px}
+  footer p{margin:0 0 6px}
+  @media (max-width:560px){
+    .wrap{padding:36px 18px 60px}
+    h1{font-size:27px}
+    h2{font-size:18px; margin-top:36px}
+    th,td{padding:9px 8px; font-size:14px}
+  }
+  @media print{
+    body{background:#fff; color:#000}
+    .wrap{max-width:none; padding:0}
+    .toc,header .logo{display:none}
+    h2{page-break-after:avoid}
+    a{color:#000; border:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">
+    <div class="logo">A</div>
+    <b>Arrowbend</b>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p class="meta">
+    <span>Effective date: December 10, 2026</span> · <span>Last updated: December 10, 2026</span> · <span>Version 1.0</span>
+  </p>
+</header>
+
+<p class="lead">
+  This policy explains what information the <strong>Arrowbend</strong> mobile game does and does not handle,
+  who else may receive it, and the choices you have. It is written to be read, not to be survived.
+</p>
+
+<ul class="toc">
+  <li><a href="#who">1. Who we are</a></li>
+  <li><a href="#summary">2. At a glance</a></li>
+  <li><a href="#device">3. Stored on your device</a></li>
+  <li><a href="#ads">4. Ad-related data</a></li>
+  <li><a href="#not">5. What we never collect</a></li>
+  <li><a href="#use">6. Purposes &amp; legal bases</a></li>
+  <li><a href="#choices">7. Your ad choices</a></li>
+  <li><a href="#sharing">8. Sharing</a></li>
+  <li><a href="#transfers">9. International transfers</a></li>
+  <li><a href="#retention">10. Retention</a></li>
+  <li><a href="#rights">11. Your rights</a></li>
+  <li><a href="#children">12. Children</a></li>
+  <li><a href="#security">13. Security</a></li>
+  <li><a href="#changes">14. Changes</a></li>
+  <li><a href="#contact">15. Contact</a></li>
+</ul>
+
+<h2 id="who">1. Who we are</h2>
+<p>
+  Arrowbend is an independent arrow-puzzle game for Android, published on Google Play under the package name
+  <code>com.arrowbend.tapaway</code>.
+</p>
+<table>
+  <tr><th>Developer</th><td>freedom57</td></tr>
+  <tr><th>App</th><td>Arrowbend (arrow puzzle game)</td></tr>
+  <tr><th>Contact</th><td><a href="mailto:moing97@gmail.com">moing97@gmail.com</a></td></tr>
+  <tr><th>Applies to</th><td>All versions distributed on Google Play, and this website</td></tr>
+</table>
+<p>
+  In this policy, “we”, “us” and “our” mean freedom57. “You” means the person using the game.
+  We are the data controller for the limited processing described below, except where we expressly name
+  Google as an independent controller for its advertising services.
+</p>
+
+<h2 id="summary">2. At a glance</h2>
+<p>If you read nothing else, read this table.</p>
+<table>
+  <tr>
+    <th>Data</th><th>Collected by us</th><th>Purpose</th>
+  </tr>
+  <tr>
+    <td>Game progress, coins, unlocked skins, language choice</td>
+    <td class="yes">Yes — stored only on your device</td>
+    <td>So the game remembers where you are. Never uploaded.</td>
+  </tr>
+  <tr>
+    <td>Advertising ID, IP address, coarse location, app interactions, diagnostic data</td>
+    <td class="no">No — collected by Google AdMob</td>
+    <td>Serving and measuring ads, which keep the game free.</td>
+  </tr>
+  <tr>
+    <td>Name, email, phone number, contacts, photos, precise location, account</td>
+    <td class="no">Never</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Analytics or crash-reporting SDKs from third parties</td>
+    <td class="no">None installed</td>
+    <td>—</td>
+  </tr>
+</table>
+
+<div class="note">
+  <strong>The short version</strong>
+  Arrowbend has no account system and no server of its own. Your progress never leaves your phone.
+  The only data that goes off-device is what Google’s advertising SDK needs in order to show an ad.
+  If you are in the EEA, UK or Switzerland, you are asked for consent before any personalized ad is requested.
+</div>
+
+<h2 id="device">3. Information stored on your device</h2>
+<p>
+  Arrowbend saves a small amount of gameplay state locally in the app’s private storage area
+  (Android <code>localStorage</code>, readable only by the app). We never transmit it, and we cannot read it remotely.
+</p>
+<ul>
+  <li><strong>Progress</strong> — the highest level you have cleared, and your best clear time per level.</li>
+  <li><strong>In-game currency</strong> — your coin balance and which skins you have unlocked.</li>
+  <li><strong>Preferences</strong> — the display language you selected, if you chose one manually.</li>
+  <li><strong>Ad pacing</strong> — a timestamp of your last rewarded ad, used to avoid showing a video back to back.</li>
+</ul>
+<p>
+  This data stays on your device until you delete it. Uninstalling Arrowbend, or clearing its storage in
+  Android Settings → Apps → Arrowbend → Storage, erases all of it permanently. Because it never reaches us,
+  there is nothing for us to delete on our side.
+</p>
+
+<h2 id="ads">4. Information collected by our advertising partner</h2>
+<p>
+  Arrowbend is free and supported by ads delivered through <strong>Google AdMob</strong>
+  (Google Mobile Ads SDK, together with Google’s User Messaging Platform for consent management).
+  When an ad is requested, Google may collect and process:
+</p>
+<ul>
+  <li><strong>Device and advertising identifiers</strong> — including your Android Advertising ID (AAID) and app set ID.</li>
+  <li><strong>IP address</strong> — from which a coarse, city-level location may be inferred. We never request GPS or precise location permission.</li>
+  <li><strong>Ad interactions</strong> — impressions, clicks, and whether a rewarded video was watched to completion.</li>
+  <li><strong>App and device information</strong> — app version, device model, operating system version, language, and general network type.</li>
+  <li><strong>Diagnostic data</strong> — crash and performance information related to the ad SDK.</li>
+</ul>
+<p>
+  Google acts as an independent controller for much of this processing, and handles it under its own policies.
+  We receive only <strong>aggregate, non-identifying reports</strong> — for example total impressions and estimated
+  revenue per country — which we use to understand whether the game is sustainable. We do not receive a list of
+  individual users, identifiers, or IP addresses.
+</p>
+<p>
+  For details, see Google’s own documents:
+  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and
+  <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>.
+</p>
+
+<h2 id="not">5. What we never collect</h2>
+<ul>
+  <li>No account, sign-up, name, email address, phone number or password — the game has no login.</li>
+  <li>No access to your contacts, calendar, photos, camera, microphone, files or SMS.</li>
+  <li>No precise GPS location.</li>
+  <li>No in-app purchases, so no payment or billing details are ever handled by us.</li>
+  <li>No third-party analytics, attribution or crash-reporting SDK. The only third-party code in the app is Google’s ad and consent SDK.</li>
+</ul>
+
+<h2 id="use">6. Purposes and legal bases</h2>
+<p>Where the GDPR, the UK GDPR or similar laws apply, we rely on the following legal bases:</p>
+<table>
+  <tr><th>Processing</th><th>Legal basis</th></tr>
+  <tr>
+    <td>Saving progress and preferences on your device</td>
+    <td>Strictly necessary to provide the game you asked for — no consent required.</td>
+  </tr>
+  <tr>
+    <td>Personalized advertising (including reading and storing advertising identifiers)</td>
+    <td><strong>Your consent</strong>, collected through Google’s consent form before any personalized ad is requested. You may withdraw it at any time (see §7).</td>
+  </tr>
+  <tr>
+    <td>Non-personalized advertising, ad delivery, frequency capping and fraud prevention</td>
+    <td><strong>Legitimate interests</strong> — keeping a free game funded without profiling you.</td>
+  </tr>
+  <tr>
+    <td>Aggregate performance and revenue reporting</td>
+    <td><strong>Legitimate interests</strong> — understanding whether the game can continue to be maintained.</td>
+  </tr>
+</table>
+<p>
+  We do not use your data for automated decision-making that produces legal or similarly significant effects,
+  and we do not build user profiles of our own.
+</p>
+
+<h2 id="choices">7. Advertising and your choices</h2>
+<h3>If you are in the EEA, the UK or Switzerland</h3>
+<p>
+  On first launch, Google’s consent form appears before any ad is requested. If you decline, the game still works
+  in full and only <strong>non-personalized ads</strong> are shown — these are selected using coarse context such as
+  your approximate region and the language of the app, not from a profile of your behaviour.
+</p>
+<h3>On any Android device</h3>
+<ul>
+  <li><strong>Reset or delete your Advertising ID</strong> — Settings → Google → Ads. Deleting it prevents apps from using it for personalization.</li>
+  <li><strong>Turn off ad personalization</strong> — same screen. This applies across all apps, including this one.</li>
+  <li><strong>Limit ad tracking at the OS level</strong> — available on Android 12 and later under Settings → Privacy → Ads.</li>
+</ul>
+<p>
+  You can also email us at <a href="mailto:moing97@gmail.com">moing97@gmail.com</a> and we will help you exercise
+  any right described in §11, or forward your request to Google where the data is held by them.
+</p>
+<p>
+  Note that no setting can remove ads entirely from Arrowbend — the game is ad-supported and has no paid ad-free tier.
+</p>
+
+<h2 id="sharing">8. Sharing and third parties</h2>
+<p>
+  We do not sell your personal information, and we do not share it for cross-app retargeting of our own.
+  The only recipient of data beyond your device is:
+</p>
+<table>
+  <tr><th>Recipient</th><td>Google LLC and its affiliates (AdMob advertising and consent services)</td></tr>
+  <tr><th>What is shared</th><td>The ad-related data listed in §4, transmitted by the Google Mobile Ads SDK directly to Google — not routed through us.</td></tr>
+  <tr><th>Purpose</th><td>Ad selection and delivery, frequency capping, fraud prevention, measurement, and consent management.</td></tr>
+  <tr><th>Their policy</th><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
+</table>
+<p>
+  We may also disclose information if we are legally required to do so, or to protect the rights and safety of
+  users — but in practice we hold no personal data that could be disclosed.
+</p>
+
+<h2 id="transfers">9. International transfers</h2>
+<p>
+  Google is a global company, so ad-related data may be processed outside the country where you live,
+  including in the United States. Where data leaves the EEA or the UK, Google relies on adequacy decisions
+  and Standard Contractual Clauses. Gameplay data never leaves your device, so it is not transferred at all.
+</p>
+
+<h2 id="retention">10. Data retention</h2>
+<ul>
+  <li><strong>Gameplay data</strong> — kept on your device until you uninstall the app or clear its storage.</li>
+  <li><strong>Ad-related data</strong> — retained by Google according to its own retention schedule; see Google’s Privacy Policy for specifics. We hold no copy.</li>
+  <li><strong>Support emails</strong> — if you write to us, we keep the correspondence only as long as needed to resolve your request, and normally no longer than 24 months.</li>
+</ul>
+
+<h2 id="rights">11. Your rights</h2>
+<p>Depending on where you live, you may have the right to:</p>
+<ul>
+  <li><strong>Access</strong> the personal data held about you, and receive a copy.</li>
+  <li><strong>Correct</strong> inaccurate data.</li>
+  <li><strong>Delete</strong> your data (the “right to be forgotten”).</li>
+  <li><strong>Restrict or object</strong> to processing, including objecting to processing based on legitimate interests.</li>
+  <li><strong>Data portability</strong> — receive your data in a structured, machine-readable format.</li>
+  <li><strong>Withdraw consent</strong> at any time, without affecting the lawfulness of processing already carried out.</li>
+  <li><strong>Lodge a complaint</strong> with your local data protection authority.</li>
+</ul>
+<p>
+  Because Arrowbend has no servers and no accounts, we usually hold <strong>no personal data about you at all</strong>.
+  In that case we will confirm this in writing. Requests concerning advertising data should be directed to Google,
+  and we will help you route them if you ask.
+</p>
+<h3>California and other U.S. state residents</h3>
+<p>
+  We do not sell personal information for money. Where personalized ads are shown, the use of advertising
+  identifiers may be treated as “sharing” for cross-context behavioral advertising under the CPRA and comparable
+  state laws. You can opt out by turning off ad personalization in Android Settings → Google → Ads, or by declining
+  the consent form where it is presented. We do not knowingly collect or share the personal information of
+  consumers under 16 for these purposes.
+</p>
+
+<h2 id="children">12. Children’s privacy</h2>
+<p>
+  Arrowbend is a general-audience puzzle game. It is <strong>not directed to children under 13</strong>
+  (or under 16 where a higher age of digital consent applies, such as in parts of the EEA), and we do not
+  knowingly collect personal information from children.
+</p>
+<p>
+  We have configured our ad requests to indicate that users are <strong>not</strong> treated as under the age of
+  consent, and we do not serve ads to users we know to be children. If you are a parent or guardian and believe a
+  child has used the game in a way that resulted in personal data being collected, contact us at
+  <a href="mailto:moing97@gmail.com">moing97@gmail.com</a> and we will act promptly — though in most cases the
+  appropriate step is simply to uninstall the app, which removes all locally stored gameplay data.
+</p>
+
+<h2 id="security">13. Security</h2>
+<p>
+  Gameplay data is held in the app’s private storage, protected by Android’s app sandbox and your device’s own
+  lock screen and encryption. Ad requests are transmitted over encrypted connections (HTTPS/TLS) by Google’s SDK.
+  No method of transmission or storage is completely secure, but the amount of data involved here is deliberately
+  minimal, which is the strongest protection we can offer: there is very little to lose.
+</p>
+
+<h2 id="changes">14. Changes to this policy</h2>
+<p>
+  If the game’s data practices change — for example, if a new SDK is added — we will update this page and change
+  the “Last updated” date above. Material changes will also be noted in the app’s release notes on Google Play.
+  Continued use of the game after an update means you accept the revised policy.
+</p>
+
+<h2 id="contact">15. Contact</h2>
+<p>
+  Questions, requests, or complaints about privacy in Arrowbend:
+</p>
+<table>
+  <tr><th>Developer</th><td>freedom57</td></tr>
+  <tr><th>Email</th><td><a href="mailto:moing97@gmail.com">moing97@gmail.com</a></td></tr>
+  <tr><th>Response time</th><td>Usually within 7 days</td></tr>
+</table>
+<p>
+  If you are in the EEA or the UK and are not satisfied with our response, you may complain to your national
+  data protection authority. A list is available at
+  <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_en" target="_blank" rel="noopener">edpb.europa.eu</a>
+  (EEA) or <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a> (UK).
+</p>
+
+<footer>
+  <p>© 2026 freedom57. Arrowbend is an independent game. Google, Google Play and AdMob are trademarks of Google LLC.</p>
+  <p>This policy applies to the Arrowbend app and to this page. It does not apply to any third-party site linked from here.</p>
+</footer>
+
+</div>
+</body>
+</html>
